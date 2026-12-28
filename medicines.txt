@@ -1,0 +1,7 @@
+# Your medicine list: one name per line, spelled as you want it printed.
+# Names only, no doses. Put the ones you prescribe most at the top.
+# Edit in Notepad and save. The app picks up changes by itself.
+Glycomet
+Evalon
+Mirago S
+Hydrocortisone

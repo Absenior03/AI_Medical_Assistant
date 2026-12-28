@@ -1,0 +1,6 @@
+streamlit==1.69.0
+faster-whisper==1.2.1
+# Do not upgrade av: newer releases drop metadata_errors, which faster-whisper 1.2.1 needs.
+av==16.1.0
+reportlab==5.2.0
+pypdfium2
